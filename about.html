@@ -1,0 +1,116 @@
+<style>
+    @import url(https://fonts.googleapis.com/css?family=Concert+One);
+
+h1 {
+  animation:glow 10s ease-in-out infinite;
+  
+  
+
+/* For less laggy effect, uncomment this:
+  
+  animation:none;
+  -webkit-text-stroke:1px #fff; 
+  
+=========== */
+  
+}
+
+
+
+body {
+    background:#0a0a0a;
+    dispay: flex;
+}
+
+.body-container {
+  background:#0a0a0a;
+  
+  text-align:center;
+  box-sizing:border-box;
+}
+
+figure {
+  animation:wobble 5s ease-in-out infinite;
+  transform-origin:center center;
+  transform-style:preserve-3d;
+}
+
+@keyframes wobble {
+  0%,100%{ transform:rotate3d(1,1,0,40deg); }
+  25%{ transform:rotate3d(-1,1,0,40deg); }
+  50%{ transform:rotate3d(-1,-1,0,40deg); }
+  75%{ transform:rotate3d(1,-1,0,40deg); }
+}
+
+h1 {
+  display:block;
+  width:100%;
+  padding:40px;
+  line-height:1.5;
+  font:900 8em 'Concert One', sans-serif;
+  text-transform:uppercase;
+  position:absolute;
+  color:#0a0a0a;
+}
+
+@keyframes glow {
+  0%,100%{ text-shadow:0 0 30px red; }
+  25%{ text-shadow:0 0 30px orange; }
+  50%{ text-shadow:0 0 30px forestgreen; }
+  75%{ text-shadow:0 0 30px cyan; }
+}
+
+h1:nth-child(2){ transform:translateZ(5px); }
+h1:nth-child(3){ transform:translateZ(10px);}
+h1:nth-child(4){ transform:translateZ(15px); }
+h1:nth-child(5){ transform:translateZ(20px); }
+h1:nth-child(6){ transform:translateZ(25px); }
+h1:nth-child(7){ transform:translateZ(30px); }
+h1:nth-child(8){ transform:translateZ(35px); }
+h1:nth-child(9){ transform:translateZ(40px); }
+h1:nth-child(10){ transform:translateZ(45px); }
+</style>
+<link rel="stylesheet" href="assets/css/style.css" />
+
+<body>
+
+    <div class="body-container">
+        <figure>
+            <h1>🔍About POSLOOOOCK</h1>
+            <h1>🔍About POSLOOOOCK</h1>
+            <h1>🔍About POSLOOOOCK</h1>
+            <h1>🔍About POSLOOOOCK</h1>
+            <h1>🔍About POSLOOOOCK</h1>
+            <h1>🔍About POSLOOOOCK</h1>
+            <h1>🔍About POSLOOOOCK</h1>
+            <h1>🔍About POSLOOOOCK</h1>
+            <h1>🔍About POSLOOOOCK</h1>
+            <h1>🔍About POSLOOOOCK</h1>
+            
+        </figure>
+    </div>
+    <main>
+        <div>
+            
+            <div data-theme="dark">
+                <div class="selector">
+                    <div class="knob"></div>
+                    <ul> 
+                        <li><span>Back</span><input type="radio" name="choice-b"  /></li>
+                        <li data-page="index.html"><span>Home</span><input type="radio" name="choice-b" /></li>
+                        <li><span>About</span><input type="radio" name="choice-b" checked/></li>
+                        <li><span>Project</span><input type="radio" name="choice-b" /></li>
+                        <li><span>More</span><input type="radio" name="choice-b" /></li>
+                        <li><span>Refresh</span><input type="radio" name="choice-b" /></li>
+                    </ul>
+                    
+                </div>
+            </div>    
+        </div>
+        
+        
+    </main>
+    
+    
+</body>
+<script src="assets/js/script.js"></script>
